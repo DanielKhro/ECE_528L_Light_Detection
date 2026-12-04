@@ -94,4 +94,4 @@ Disadvantages:
 - Potential addressing conflicts
 
 # Question 4
-**NEED TO DO**
+I recorded about 303 kHz for the SCL frequency. It's lower than the expected 400 kHz but that most likely is due to the PUR that is enabled for I2C. The waveforms also took a toll as well from them as they didn't appear as square waves but heavily sloped signals.
