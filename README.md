@@ -60,7 +60,9 @@ The TI-RSLK MAX that utilizes the MSP432 microcontroller is now integrated with 
 - Oscilloscope Probes (3)
 
 # Analysis and Results
-**Upload Image**
+<img width="167" height="359" alt="Code_Output" src="https://github.com/user-attachments/assets/a0395388-4a82-4be7-b2b0-18a5fbdc1b4a" />
+
+<img width="344" height="213" alt="Controller_1_Block" src="https://github.com/user-attachments/assets/41db2fbb-9294-48a0-9542-cdf7054483d7" />
 
 The robot moves accordingly by intervals of 10% for the duty cycle until 70% since we deemed that 70% would be max in lab. The robot will calculate the pwm values using lux where 10,000-19,999 will be 10%, 20,000-29,999 20%, etc. The car will move properly under testing and responds correctly when reading the lux values from the terminal. Image above represents the lux outputting on a terminal for evidence of connection. 
 
